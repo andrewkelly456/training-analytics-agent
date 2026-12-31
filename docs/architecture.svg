@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 7 983 534" width="983" height="534" role="img" aria-label="Architecture: the AI agent workflow for the Ironman Training Analytics Dashboard. A finished workout is texted from a phone to an agent running on a home computer. A gateway program and the Hermes agent run on the home computer, and the phone connects to them over a private Tailscale network.">
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">
+    <rect x="10" y="10" width="190" height="60" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <circle cx="40" cy="40" r="17" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+    <path d="M32 41 L38 47 L49 33" fill="none" stroke="#16a34a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="128" y="36" font-weight="700">Workout</text>
+    <text x="128" y="54" font-weight="700">Finished</text>
+
+    <rect x="10" y="94" width="190" height="60" rx="12" fill="#e2e8f0" stroke="#075985" stroke-width="2"/>
+    <text x="105" y="120" font-weight="700">I text my agent</text>
+    <text x="105" y="138" font-weight="700">from my phone</text>
+
+    <polygon points="222,115 248,115 248,102 282,124 248,146 248,133 222,133" fill="#e2e8f0" stroke="#075985" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Hermes Agent: the robot head, to the right of the blue arrow -->
+    <text x="352" y="56" font-weight="700">Hermes Agent</text>
+    <line x1="352" y1="92" x2="352" y2="76" stroke="#075985" stroke-width="3"/>
+    <circle cx="352" cy="71" r="5" fill="#075985"/>
+    <rect x="304" y="114" width="8" height="22" rx="3" fill="#075985"/>
+    <rect x="392" y="114" width="8" height="22" rx="3" fill="#075985"/>
+    <rect x="312" y="92" width="80" height="65" rx="14" fill="#e2e8f0" stroke="#075985" stroke-width="3"/>
+    <circle cx="334" cy="117" r="6" fill="#075985"/>
+    <circle cx="370" cy="117" r="6" fill="#075985"/>
+    <path d="M336 139 H368" fill="none" stroke="#075985" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Hermes sends the workout file to AWS: API Gateway, then Lambda (which uses S3 and CloudWatch Logs) -->
+    <polygon points="436,115 462,115 462,102 496,124 462,146 462,133 436,133" fill="#e2e8f0" stroke="#075985" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <text x="466" y="94" font-size="14" font-weight="700">PUT /csv request</text>
+    <rect x="532" y="72" width="134" height="104" rx="12" fill="#e2e8f0" stroke="#075985" stroke-width="2"/>
+    <text x="599" y="94" font-weight="700">AWS</text>
+    <rect x="545" y="108" width="108" height="40" rx="8" fill="#ffffff" stroke="#075985" stroke-width="1.5"/>
+    <text x="599" y="133">API Gateway</text>
+
+    <polygon points="675,115 701,115 701,102 735,124 701,146 701,133 675,133" fill="#e2e8f0" stroke="#075985" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <rect x="744" y="10" width="229" height="168" rx="12" fill="#e2e8f0" stroke="#075985" stroke-width="2"/>
+    <text x="858.5" y="32" font-weight="700">AWS</text>
+    <rect x="809" y="42" width="99" height="40" rx="8" fill="#ffffff" stroke="#075985" stroke-width="1.5"/>
+    <text x="858.5" y="67">Lambda</text>
+    <path d="M791 114 L858.5 82 L898.5 114" fill="none" stroke="#075985" stroke-width="1.5" stroke-linejoin="round"/>
+    <rect x="756" y="114" width="70" height="40" rx="8" fill="#ffffff" stroke="#075985" stroke-width="1.5"/>
+    <text x="791" y="139">S3</text>
+    <rect x="836" y="114" width="125" height="40" rx="8" fill="#ffffff" stroke="#075985" stroke-width="1.5"/>
+    <text x="898.5" y="139">CloudWatch Logs</text>
+
+    <!-- The whole Tailscale section sits 10px lower, so there is more room under the AWS row -->
+    <g transform="translate(0 10)">
+    <!-- Tailscale: a dotted box around the phone and the home computer -->
+    <rect x="10" y="190" width="963" height="338" rx="24" fill="#f3f4f6" stroke="#000000" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="491.5" y="218" font-size="18" font-weight="700">Tailscale</text>
+    <text x="491.5" y="245" font-size="15">Both my phone and the PC share a private network, allowing my phone and PC to communicate.</text>
+
+    <!-- Phone (left) -->
+    <text x="105" y="318" font-weight="700">Mobile Phone</text>
+    <rect x="70" y="330" width="70" height="124" rx="12" fill="#ffffff" stroke="#075985" stroke-width="3"/>
+    <rect x="76" y="345" width="58" height="92" rx="4" fill="none" stroke="#075985" stroke-width="1.5"/>
+    <rect x="94" y="336" width="22" height="4" rx="2" fill="#075985"/>
+    <circle cx="105" cy="446" r="3.5" fill="none" stroke="#075985" stroke-width="1.5"/>
+
+    <!-- Everything from here down moves up together (the phone and its label stay put) -->
+    <g transform="translate(38 -24)">
+    <!-- Sub box: the home computer and the programs that run on it -->
+    <rect x="235" y="294" width="635" height="244" rx="18" fill="#ffffff"/>
+    <path d="M235 466 H870 V520 A18 18 0 0 1 852 538 H253 A18 18 0 0 1 235 520 Z" fill="#e2e8f0"/>
+    <line x1="235" y1="466" x2="870" y2="466" stroke="#075985" stroke-width="2"/>
+    <rect x="235" y="294" width="635" height="244" rx="18" fill="none" stroke="#075985" stroke-width="2"/>
+
+    <!-- Inner sub box (orange dotted): the gateway and Hermes -->
+    <rect x="250" y="306" width="270" height="153" rx="14" fill="none" stroke="#f97316" stroke-width="2.5" stroke-dasharray="6 5"/>
+
+    <!-- Gateway: a door with a padlock -->
+    <text x="315" y="332" font-weight="700">Gateway</text>
+    <path d="M280 441 V387 A35 35 0 0 1 350 387 V441 Z" fill="#e2e8f0" stroke="#075985" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M308 396 V389 A7 7 0 0 1 322 389 V396" fill="none" stroke="#075985" stroke-width="2.5"/>
+    <rect x="303" y="396" width="24" height="19" rx="3" fill="#075985"/>
+
+    <!-- Hermes: a robot head -->
+    <text x="445" y="332" font-weight="700">Hermes</text>
+    <line x1="445" y1="376" x2="445" y2="360" stroke="#075985" stroke-width="3"/>
+    <circle cx="445" cy="355" r="5" fill="#075985"/>
+    <rect x="397" y="398" width="8" height="22" rx="3" fill="#075985"/>
+    <rect x="485" y="398" width="8" height="22" rx="3" fill="#075985"/>
+    <rect x="405" y="376" width="80" height="65" rx="14" fill="#e2e8f0" stroke="#075985" stroke-width="3"/>
+    <circle cx="427" cy="401" r="6" fill="#075985"/>
+    <circle cx="463" cy="401" r="6" fill="#075985"/>
+    <path d="M429 423 H461" fill="none" stroke="#075985" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Dotted arrows: phone -> gateway -> Hermes (top), then Hermes -> gateway -> phone (bottom) -->
+    <g fill="none" stroke="#1f2937" stroke-width="2.5" stroke-dasharray="5 5">
+      <path d="M106 385 H267"/>
+      <path d="M352 385 H392"/>
+      <path d="M401 425 H363"/>
+      <path d="M276 425 H115"/>
+    </g>
+    <polygon points="278,385 267,379.5 267,390.5" fill="#1f2937"/>
+    <polygon points="403,385 392,379.5 392,390.5" fill="#1f2937"/>
+    <polygon points="352,425 363,419.5 363,430.5" fill="#1f2937"/>
+    <polygon points="104,425 115,419.5 115,430.5" fill="#1f2937"/>
+
+    <!-- Arrow from the PC toward the orange box: the gateway and Hermes are hosted on the PC -->
+    <text x="625" y="326">Gateway and Hermes</text>
+    <text x="625" y="343">hosted on PC</text>
+    <path d="M722 354 H540" fill="none" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="528,354 540,348.5 540,359.5" fill="#1f2937"/>
+
+    <!-- Claude logo (the orange symbol only), embedded in the file so GitHub shows it -->
+    <image x="658" y="383" width="60" height="58" href="data:image/png;base64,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"/>
+
+    <!-- Solid arrow from the Claude logo to Hermes -->
+    <text x="588" y="402" font-size="12">Hermes is powered by</text>
+    <text x="588" y="417" font-size="12">my Claude subscription</text>
+    <path d="M652 426 H512" fill="none" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="500,426 512,420.5 512,431.5" fill="#1f2937"/>
+
+    <!-- Home computer -->
+    <text x="785" y="314" font-weight="700">PC that stays</text>
+    <text x="785" y="332" font-weight="700">plugged in</text>
+    <rect x="730" y="352" width="110" height="66" rx="6" fill="#ffffff" stroke="#075985" stroke-width="3"/>
+    <rect x="738" y="360" width="94" height="50" rx="3" fill="none" stroke="#075985" stroke-width="1.5"/>
+    <rect x="780" y="418" width="10" height="16" fill="#075985"/>
+    <rect x="760" y="434" width="50" height="7" rx="3" fill="#075985"/>
+    <!-- Explanation: a box attached to the bottom of the gateway, Hermes and PC section -->
+    <g font-size="15" text-anchor="start">
+      <text x="251" y="490">The PC hosts the gateway program and Hermes. Since the phone and the PC are</text>
+      <text x="251" y="510">connected through Tailscale, the phone talks to the gateway. The PC stays plugged in,</text>
+      <text x="251" y="530">allowing me to reach Hermes from my mobile phone.</text>
+    </g>
+    </g>
+    </g>
+  </g>
+</svg>
