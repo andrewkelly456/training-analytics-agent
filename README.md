@@ -3,9 +3,9 @@
 ![Hermes Agent](https://img.shields.io/badge/Hermes%20Agent-075985) ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-242424?logo=tailscale&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E) ![Lambda](https://img.shields.io/badge/Lambda-FF9900) ![S3](https://img.shields.io/badge/S3-569A31)
 
 After every workout, I text my AI agent, Hermes, and it updates my training dashboard on its own.<br />
-[This is the dashboard Hermes updates.](https://training-analytics-seven.vercel.app/) The skill I used to teach my Hermes Agent how to log workouts is attached below.
+This is the <a href="https://training-analytics-seven.vercel.app/"><u>dashboard</u></a> Hermes updates. The skill I used to teach my Hermes Agent how to log workouts is attached below.
 
-## [<img align="right" src="docs/note.svg" alt="Note: Check my dashboard repo to better understand how AWS works in this project.">](https://github.com/andrewkelly456/training-analytics) Architecture
+## [<img align="right" src="docs/note.svg" alt="Note: Check my dashboard readme file to better understand how AWS works in this project.">](https://github.com/andrewkelly456/training-analytics) Architecture
 
 ![Architecture diagram](docs/architecture.svg)
 
