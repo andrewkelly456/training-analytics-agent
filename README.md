@@ -5,7 +5,7 @@
 After every workout, I text my AI agent, Hermes, and it updates my training dashboard on its own.<br />
 This is the <a href="https://training-analytics-seven.vercel.app/"><u>dashboard</u></a> Hermes updates. The skill I used to teach my Hermes Agent how to log workouts is attached below.
 
-## [<img align="right" src="docs/note.svg" alt="Note: Check my dashboard readme file to better understand how AWS works in this project.">](https://github.com/andrewkelly456/training-analytics) Architecture
+## <a href="https://github.com/andrewkelly456/training-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/note-dark.svg"><img align="right" src="docs/note.svg" alt="Note: Check my dashboard readme file to better understand how AWS works in this project."></picture></a> Architecture
 
 ![Architecture diagram](docs/architecture.svg)
 
@@ -27,7 +27,7 @@ This is the <a href="https://training-analytics-seven.vercel.app/"><u>dashboard<
 
 ## Agent Instructions (agent skill)
 
-````markdown
+````text
 ---
 name: workout-log-dashboard
 description: Use when user reports a workout. Log it, publish via API.
